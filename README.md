@@ -1,5 +1,9 @@
 # ZT9101 USB Wi-Fi driver for current Linux kernels
 
+[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=Radiance-Philippines_zt9101-linux&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Radiance-Philippines_zt9101-linux)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=Radiance-Philippines_zt9101-linux&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=Radiance-Philippines_zt9101-linux)
+[![Scanned by Aikido](https://img.shields.io/badge/security-scanned%20by%20Aikido-6551F5)](https://www.aikido.dev)
+
 Linux driver for **ZTop ZT9101** 802.11n (2.4 GHz) USB Wi-Fi adapters, patched to build
 and run on current kernels (6.13 → 7.2). These adapters are sold under generic names such
 as "Wireless 11N USB Adapter"; `lsusb` shows:
